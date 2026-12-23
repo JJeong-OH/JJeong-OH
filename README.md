@@ -1,6 +1,5 @@
 <div align="center">
 
-# JJeong-OH
 
 **클라우드 · 네트워크 · 서버 인프라 보안**
 
